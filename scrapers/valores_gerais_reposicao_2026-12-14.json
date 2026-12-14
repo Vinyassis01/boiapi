@@ -1,0 +1,104 @@
+{"estado":"RJ","animal":"vaca magra","valor_animal":"4398,75","valor_kg":"12,75","relacao_troca":"10,92","data":"2026-12-14"}
+{"estado":"RJ","animal":"novilha (9@)","valor_animal":"3676,60","valor_kg":"14,42","relacao_troca":"9,12","data":"2026-12-14"}
+{"estado":"RJ","animal":"bezerra (7@)","valor_animal":"3200,64","valor_kg":"15,61","relacao_troca":"7,94","data":"2026-12-14"}
+{"estado":"RJ","animal":"bezerra (7@)","valor_animal":"2825,64","valor_kg":"15,70","relacao_troca":"7,01","data":"2026-12-14"}
+{"estado":"RR","animal":"vaca magra","valor_animal":"3844,18","valor_kg":"11,14","relacao_troca":"10,33","data":"2026-12-14"}
+{"estado":"RR","animal":"novilha (9@)","valor_animal":"3053,20","valor_kg":"11,97","relacao_troca":"8,21","data":"2026-12-14"}
+{"estado":"RR","animal":"bezerra (7@)","valor_animal":"2525,25","valor_kg":"12,32","relacao_troca":"6,79","data":"2026-12-14"}
+{"estado":"RR","animal":"bezerra (7@)","valor_animal":"2237,63","valor_kg":"12,43","relacao_troca":"6,02","data":"2026-12-14"}
+{"estado":"SP","animal":"vaca magra","valor_animal":"3975,67","valor_kg":"12,05","relacao_troca":"10,06","data":"2026-12-14"}
+{"estado":"SP","animal":"novilha (9@)","valor_animal":"3790,26","valor_kg":"14,04","relacao_troca":"9,60","data":"2026-12-14"}
+{"estado":"SP","animal":"bezerra (7@)","valor_animal":"3285,62","valor_kg":"15,65","relacao_troca":"8,32","data":"2026-12-14"}
+{"estado":"SP","animal":"bezerra (7@)","valor_animal":"2906,92","valor_kg":"16,15","relacao_troca":"7,36","data":"2026-12-14"}
+{"estado":"MG","animal":"vaca magra","valor_animal":"4136,30","valor_kg":"12,53","relacao_troca":"10,55","data":"2026-12-14"}
+{"estado":"MG","animal":"novilha (9@)","valor_animal":"3821,30","valor_kg":"14,15","relacao_troca":"9,74","data":"2026-12-14"}
+{"estado":"MG","animal":"bezerra (7@)","valor_animal":"3246,57","valor_kg":"15,46","relacao_troca":"8,28","data":"2026-12-14"}
+{"estado":"MG","animal":"bezerra (7@)","valor_animal":"2861,20","valor_kg":"15,90","relacao_troca":"7,29","data":"2026-12-14"}
+{"estado":"GO","animal":"vaca magra","valor_animal":"4325,03","valor_kg":"13,11","relacao_troca":"11,12","data":"2026-12-14"}
+{"estado":"GO","animal":"novilha (9@)","valor_animal":"3651,30","valor_kg":"13,52","relacao_troca":"9,39","data":"2026-12-14"}
+{"estado":"GO","animal":"bezerra (7@)","valor_animal":"3155,16","valor_kg":"15,02","relacao_troca":"8,11","data":"2026-12-14"}
+{"estado":"GO","animal":"bezerra (7@)","valor_animal":"2782,97","valor_kg":"15,46","relacao_troca":"7,15","data":"2026-12-14"}
+{"estado":"MS","animal":"vaca magra","valor_animal":"4369,10","valor_kg":"13,24","relacao_troca":"11,22","data":"2026-12-14"}
+{"estado":"MS","animal":"novilha (9@)","valor_animal":"4120,20","valor_kg":"15,26","relacao_troca":"10,58","data":"2026-12-14"}
+{"estado":"MS","animal":"bezerra (7@)","valor_animal":"3379,60","valor_kg":"16,09","relacao_troca":"8,68","data":"2026-12-14"}
+{"estado":"MS","animal":"bezerra (7@)","valor_animal":"3256,65","valor_kg":"18,09","relacao_troca":"8,36","data":"2026-12-14"}
+{"estado":"BA","animal":"vaca magra","valor_animal":"3787,14","valor_kg":"11,48","relacao_troca":"9,65","data":"2026-12-14"}
+{"estado":"BA","animal":"novilha (9@)","valor_animal":"3495,00","valor_kg":"12,94","relacao_troca":"8,90","data":"2026-12-14"}
+{"estado":"BA","animal":"bezerra (7@)","valor_animal":"2870,00","valor_kg":"13,67","relacao_troca":"7,31","data":"2026-12-14"}
+{"estado":"BA","animal":"bezerra (7@)","valor_animal":"2514,67","valor_kg":"13,97","relacao_troca":"6,41","data":"2026-12-14"}
+{"estado":"MT","animal":"vaca magra","valor_animal":"4638,63","valor_kg":"14,06","relacao_troca":"12,18","data":"2026-12-14"}
+{"estado":"MT","animal":"novilha (9@)","valor_animal":"3806,34","valor_kg":"14,10","relacao_troca":"10,00","data":"2026-12-14"}
+{"estado":"MT","animal":"bezerra (7@)","valor_animal":"3245,68","valor_kg":"15,46","relacao_troca":"8,52","data":"2026-12-14"}
+{"estado":"MT","animal":"bezerra (7@)","valor_animal":"2822,85","valor_kg":"15,68","relacao_troca":"7,41","data":"2026-12-14"}
+{"estado":"PR","animal":"vaca magra","valor_animal":"4324,56","valor_kg":"13,10","relacao_troca":"10,76","data":"2026-12-14"}
+{"estado":"PR","animal":"novilha (9@)","valor_animal":"3775,27","valor_kg":"13,98","relacao_troca":"9,39","data":"2026-12-14"}
+{"estado":"PR","animal":"bezerra (7@)","valor_animal":"3294,70","valor_kg":"15,69","relacao_troca":"8,20","data":"2026-12-14"}
+{"estado":"PR","animal":"bezerra (7@)","valor_animal":"2843,54","valor_kg":"15,80","relacao_troca":"7,07","data":"2026-12-14"}
+{"estado":"PA","animal":"vaca magra","valor_animal":"4017,42","valor_kg":"12,17","relacao_troca":"10,27","data":"2026-12-14"}
+{"estado":"PA","animal":"novilha (9@)","valor_animal":"3533,28","valor_kg":"13,09","relacao_troca":"9,04","data":"2026-12-14"}
+{"estado":"PA","animal":"bezerra (7@)","valor_animal":"2925,80","valor_kg":"13,93","relacao_troca":"7,48","data":"2026-12-14"}
+{"estado":"PA","animal":"bezerra (7@)","valor_animal":"2585,30","valor_kg":"14,36","relacao_troca":"6,61","data":"2026-12-14"}
+{"estado":"RO","animal":"vaca magra","valor_animal":"3896,48","valor_kg":"11,81","relacao_troca":"10,25","data":"2026-12-14"}
+{"estado":"RO","animal":"novilha (9@)","valor_animal":"3357,52","valor_kg":"12,44","relacao_troca":"8,84","data":"2026-12-14"}
+{"estado":"RO","animal":"bezerra (7@)","valor_animal":"2805,48","valor_kg":"13,36","relacao_troca":"7,38","data":"2026-12-14"}
+{"estado":"RO","animal":"bezerra (7@)","valor_animal":"2518,33","valor_kg":"13,99","relacao_troca":"6,63","data":"2026-12-14"}
+{"estado":"TO","animal":"vaca magra","valor_animal":"4285,69","valor_kg":"12,99","relacao_troca":"10,91","data":"2026-12-14"}
+{"estado":"TO","animal":"novilha (9@)","valor_animal":"3635,48","valor_kg":"13,46","relacao_troca":"9,25","data":"2026-12-14"}
+{"estado":"TO","animal":"bezerra (7@)","valor_animal":"3101,00","valor_kg":"14,77","relacao_troca":"7,89","data":"2026-12-14"}
+{"estado":"TO","animal":"bezerra (7@)","valor_animal":"2828,07","valor_kg":"15,71","relacao_troca":"7,20","data":"2026-12-14"}
+{"estado":"AC","animal":"vaca magra","valor_animal":"3581,50","valor_kg":"10,85","relacao_troca":"9,89","data":"2026-12-14"}
+{"estado":"AC","animal":"novilha (9@)","valor_animal":"3348,21","valor_kg":"12,40","relacao_troca":"9,25","data":"2026-12-14"}
+{"estado":"AC","animal":"bezerra (7@)","valor_animal":"2660,50","valor_kg":"12,67","relacao_troca":"7,35","data":"2026-12-14"}
+{"estado":"AC","animal":"bezerra (7@)","valor_animal":"2344,25","valor_kg":"13,02","relacao_troca":"6,48","data":"2026-12-14"}
+{"estado":"SP","animal":"boi magro","valor_animal":"5605,24","valor_kg":"14,95","relacao_troca":"14,19","data":"2026-12-14"}
+{"estado":"SP","animal":"garrote","valor_animal":"4836,00","valor_kg":"16,12","relacao_troca":"12,24","data":"2026-12-14"}
+{"estado":"SP","animal":"bezerro","valor_animal":"4289,26","valor_kg":"17,87","relacao_troca":"10,86","data":"2026-12-14"}
+{"estado":"SP","animal":"bezerro desmamado","valor_animal":"3725,35","valor_kg":"19,10","relacao_troca":"9,43","data":"2026-12-14"}
+{"estado":"MG","animal":"boi magro","valor_animal":"5507,92","valor_kg":"14,69","relacao_troca":"14,04","data":"2026-12-14"}
+{"estado":"MG","animal":"garrote","valor_animal":"4758,86","valor_kg":"15,86","relacao_troca":"12,13","data":"2026-12-14"}
+{"estado":"MG","animal":"bezerro","valor_animal":"4306,40","valor_kg":"17,94","relacao_troca":"10,98","data":"2026-12-14"}
+{"estado":"MG","animal":"bezerro desmamado","valor_animal":"3689,46","valor_kg":"18,92","relacao_troca":"9,41","data":"2026-12-14"}
+{"estado":"GO","animal":"boi magro","valor_animal":"5501,82","valor_kg":"14,67","relacao_troca":"14,14","data":"2026-12-14"}
+{"estado":"GO","animal":"garrote","valor_animal":"4677,91","valor_kg":"15,59","relacao_troca":"12,03","data":"2026-12-14"}
+{"estado":"GO","animal":"bezerro","valor_animal":"4139,32","valor_kg":"17,25","relacao_troca":"10,64","data":"2026-12-14"}
+{"estado":"GO","animal":"bezerro desmamado","valor_animal":"3615,38","valor_kg":"18,54","relacao_troca":"9,29","data":"2026-12-14"}
+{"estado":"MS","animal":"boi magro","valor_animal":"5825,26","valor_kg":"15,53","relacao_troca":"14,96","data":"2026-12-14"}
+{"estado":"MS","animal":"garrote","valor_animal":"5172,00","valor_kg":"17,24","relacao_troca":"13,28","data":"2026-12-14"}
+{"estado":"MS","animal":"bezerro","valor_animal":"4511,49","valor_kg":"18,80","relacao_troca":"11,59","data":"2026-12-14"}
+{"estado":"MS","animal":"bezerro desmamado","valor_animal":"4115,11","valor_kg":"21,10","relacao_troca":"10,57","data":"2026-12-14"}
+{"estado":"BA","animal":"boi magro","valor_animal":"5375,82","valor_kg":"14,34","relacao_troca":"13,70","data":"2026-12-14"}
+{"estado":"BA","animal":"garrote","valor_animal":"4550,00","valor_kg":"15,17","relacao_troca":"11,59","data":"2026-12-14"}
+{"estado":"BA","animal":"bezerro","valor_animal":"4060,00","valor_kg":"16,92","relacao_troca":"10,34","data":"2026-12-14"}
+{"estado":"BA","animal":"bezerro desmamado","valor_animal":"3440,28","valor_kg":"17,64","relacao_troca":"8,77","data":"2026-12-14"}
+{"estado":"MT","animal":"boi magro","valor_animal":"5615,45","valor_kg":"14,97","relacao_troca":"14,75","data":"2026-12-14"}
+{"estado":"MT","animal":"garrote","valor_animal":"4835,16","valor_kg":"16,12","relacao_troca":"12,70","data":"2026-12-14"}
+{"estado":"MT","animal":"bezerro","valor_animal":"4284,22","valor_kg":"17,85","relacao_troca":"11,25","data":"2026-12-14"}
+{"estado":"MT","animal":"bezerro desmamado","valor_animal":"3674,12","valor_kg":"18,84","relacao_troca":"9,65","data":"2026-12-14"}
+{"estado":"PR","animal":"boi magro","valor_animal":"5505,34","valor_kg":"14,68","relacao_troca":"13,69","data":"2026-12-14"}
+{"estado":"PR","animal":"garrote","valor_animal":"4723,33","valor_kg":"15,74","relacao_troca":"11,75","data":"2026-12-14"}
+{"estado":"PR","animal":"bezerro","valor_animal":"4295,62","valor_kg":"17,90","relacao_troca":"10,69","data":"2026-12-14"}
+{"estado":"PR","animal":"bezerro desmamado","valor_animal":"3694,45","valor_kg":"18,95","relacao_troca":"9,19","data":"2026-12-14"}
+{"estado":"PA","animal":"boi magro","valor_animal":"5473,13","valor_kg":"14,60","relacao_troca":"14,00","data":"2026-12-14"}
+{"estado":"PA","animal":"garrote","valor_animal":"4513,05","valor_kg":"15,04","relacao_troca":"11,54","data":"2026-12-14"}
+{"estado":"PA","animal":"bezerro","valor_animal":"4082,64","valor_kg":"17,01","relacao_troca":"10,44","data":"2026-12-14"}
+{"estado":"PA","animal":"bezerro desmamado","valor_animal":"3434,19","valor_kg":"17,61","relacao_troca":"8,78","data":"2026-12-14"}
+{"estado":"RO","animal":"boi magro","valor_animal":"4968,75","valor_kg":"13,25","relacao_troca":"13,08","data":"2026-12-14"}
+{"estado":"RO","animal":"garrote","valor_animal":"4233,33","valor_kg":"14,11","relacao_troca":"11,14","data":"2026-12-14"}
+{"estado":"RO","animal":"bezerro","valor_animal":"3832,14","valor_kg":"15,97","relacao_troca":"10,08","data":"2026-12-14"}
+{"estado":"RO","animal":"bezerro desmamado","valor_animal":"3296,39","valor_kg":"16,90","relacao_troca":"8,67","data":"2026-12-14"}
+{"estado":"TO","animal":"boi magro","valor_animal":"5582,74","valor_kg":"14,89","relacao_troca":"14,21","data":"2026-12-14"}
+{"estado":"TO","animal":"garrote","valor_animal":"4658,00","valor_kg":"15,53","relacao_troca":"11,85","data":"2026-12-14"}
+{"estado":"TO","animal":"bezerro","valor_animal":"4222,13","valor_kg":"17,59","relacao_troca":"10,74","data":"2026-12-14"}
+{"estado":"TO","animal":"bezerro desmamado","valor_animal":"3789,13","valor_kg":"19,43","relacao_troca":"9,64","data":"2026-12-14"}
+{"estado":"AC","animal":"boi magro","valor_animal":"4815,05","valor_kg":"12,84","relacao_troca":"13,30","data":"2026-12-14"}
+{"estado":"AC","animal":"garrote","valor_animal":"4052,16","valor_kg":"13,51","relacao_troca":"11,19","data":"2026-12-14"}
+{"estado":"AC","animal":"bezerro","valor_animal":"3485,24","valor_kg":"14,52","relacao_troca":"9,63","data":"2026-12-14"}
+{"estado":"AC","animal":"bezerro desmamado","valor_animal":"3162,46","valor_kg":"16,22","relacao_troca":"8,74","data":"2026-12-14"}
+{"estado":"MA","animal":"boi magro","valor_animal":"4852,43","valor_kg":"12,94","relacao_troca":"12,32","data":"2026-12-14"}
+{"estado":"MA","animal":"garrote","valor_animal":"4013,48","valor_kg":"13,38","relacao_troca":"10,19","data":"2026-12-14"}
+{"estado":"MA","animal":"bezerro","valor_animal":"3780,00","valor_kg":"15,75","relacao_troca":"9,59","data":"2026-12-14"}
+{"estado":"MA","animal":"bezerro desmamado","valor_animal":"3380,63","valor_kg":"17,34","relacao_troca":"8,58","data":"2026-12-14"}
+{"estado":"RJ","animal":"boi magro","valor_animal":"5175,00","valor_kg":"13,80","relacao_troca":"12,84","data":"2026-12-14"}
+{"estado":"RJ","animal":"garrote","valor_animal":"4325,75","valor_kg":"14,42","relacao_troca":"10,73","data":"2026-12-14"}
+{"estado":"RJ","animal":"bezerro","valor_animal":"3946,67","valor_kg":"16,44","relacao_troca":"9,79","data":"2026-12-14"}
+{"estado":"RJ","animal":"bezerro desmamado","valor_animal":"3324,29","valor_kg":"17,05","relacao_troca":"8,25","data":"2026-12-14"}
